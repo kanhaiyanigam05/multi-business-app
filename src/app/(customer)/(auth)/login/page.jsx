@@ -1,12 +1,39 @@
+"use client";
 import Link from "next/link";
+import Image from "next/image";
+import {useAuth} from "@/lib/auth/specific/customer";
+import {useForm} from "react-hook-form";
+import {useServerErrors} from "@/hooks/useServerErrors";
 
-const Login = () => {
+const LoginPage = () => {
+    const { login } = useAuth();
+    const {
+        register,
+        handleSubmit,
+        setError,
+        formState: { errors, isSubmitting },
+    } = useForm({
+        defaultValues: { email: '', password: '' },
+    });
+
+    const { applyServerErrors } = useServerErrors(setError);
+
+    const onSubmit = async (data) => {
+        await login(data, {
+            onSuccess: () => {
+                window.location.href = '/dashboard'
+            },
+            onError: applyServerErrors,
+        })
+    }
+
+
     return (
         <section className="bg-gray-100 min-h-screen flex items-center justify-center">
             <Link href={'/'} className="fixed top-5 right-6 text-gray-500 hover:text-gray-800 transition text-xl font-light cursor-pointer">&#x2715;</Link>
-            <div className="bg-white rounded-xl shadow-sm w-full max-w-[360px] px-8 py-8">
-                <div className="text-center mb-6">
-                    <span className="text-primary-500 font-bold text-2xl tracking-tight">vagaro</span>
+            <form onSubmit={handleSubmit(onSubmit)} className="bg-white rounded-xl shadow-sm w-full max-w-[360px] px-8 py-8">
+                <div className="flex justify-center mb-6">
+                    <Image src={"/images/logo/logo.png"} alt="Chexaf Logo" width={120} height={50} />
                 </div>
                 <div className="flex flex-col gap-3 mb-5">
 
@@ -37,7 +64,7 @@ const Login = () => {
 
                 <div className="flex items-center gap-3 mb-5">
                     <hr className="flex-1 border-gray-200" />
-                    <span className="text-gray-400 text-xs whitespace-nowrap">or Log In with Vagaro</span>
+                    <span className="text-gray-400 text-xs whitespace-nowrap">or Log In with Chexaf</span>
                     <hr className="flex-1 border-gray-200" />
                 </div>
 
@@ -47,14 +74,26 @@ const Login = () => {
                         <svg className="w-4 h-4 text-gray-400 flex-shrink-0" fill="none" stroke="currentColor" strokeWidth="1.5" viewBox="0 0 24 24">
                             <path strokeLinecap="round" strokeLinejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25H4.5a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5H4.5a2.25 2.25 0 00-2.25 2.25m19.5 0l-9.75 6.75L2.25 6.75"/>
                         </svg>
-                        <input type="text" placeholder="Username or Email" className="flex-1 text-sm text-gray-700 placeholder-gray-400 outline-none bg-transparent" />
+                        <input
+                            type="email"
+                            placeholder="Email"
+                            className="flex-1 text-sm text-gray-700 placeholder-gray-400 outline-none bg-transparent"
+                            {...register('email', { required: 'Email is required' })}
+                        />
+                        {errors.email && <span className="text-red-500 text-xs">{errors.email.message}</span>}
                     </div>
 
                     <div className="flex items-center border border-gray-300 rounded px-3 py-2.5 gap-2 focus-within:border-gray-400 transition">
                         <svg className="w-4 h-4 text-gray-400 flex-shrink-0" fill="none" stroke="currentColor" strokeWidth="1.5" viewBox="0 0 24 24">
                             <path strokeLinecap="round" strokeLinejoin="round" d="M16.5 10.5V6.75a4.5 4.5 0 10-9 0v3.75m-.75 11.25h10.5a2.25 2.25 0 002.25-2.25v-6.75a2.25 2.25 0 00-2.25-2.25H6.75a2.25 2.25 0 00-2.25 2.25v6.75a2.25 2.25 0 002.25 2.25z"/>
                         </svg>
-                        <input type="password" placeholder="Password" className="flex-1 text-sm text-gray-700 placeholder-gray-400 outline-none bg-transparent" />
+                        <input
+                            type="password"
+                            placeholder="Password"
+                            className="flex-1 text-sm text-gray-700 placeholder-gray-400 outline-none bg-transparent"
+                            {...register('password', { required: 'Password is required' })}
+                        />
+                        {errors.password && <span className="text-red-500 text-xs">{errors.password.message}</span>}
                     </div>
                 </div>
 
@@ -66,16 +105,16 @@ const Login = () => {
                     <a href="#" className="text-sm text-blue-500 hover:underline">Forgot Password?</a>
                 </div>
 
-                <button className="w-full bg-primary-500 hover:bg-primary-600 transition text-white text-sm font-semibold py-3 rounded mb-6 cursor-pointer">
+                <button type={'submit'} className="w-full bg-primary-500 hover:bg-primary-600 transition text-white text-sm font-semibold py-3 rounded mb-6 cursor-pointer">
                     Login
                 </button>
 
                 <p className="text-center text-sm text-gray-600">
                     Don&#39;t have an account?
-                    <a href="#" className="text-blue-500 hover:underline ml-1">Sign Up Now</a>
+                    <Link href={'/sign-up'} className="text-blue-500 hover:underline ml-1">Sign Up Now</Link>
                 </p>
-            </div>
+            </form>
         </section>
     );
 }
-export default Login;
+export default LoginPage;

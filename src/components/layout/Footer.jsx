@@ -1,7 +1,8 @@
+import Link from "next/link";
 
 const Footer = () => {
     return (
-        <footer className="w-full bg-[#1e1e1e] rounded-2xl px-10 py-12">
+        <footer className="w-full bg-[#1e1e1e] px-10 py-12">
 
             <div className="flex justify-center gap-6 mb-12">
                 <div className="bg-[#2a2a2a] rounded-2xl px-8 py-5 flex flex-col items-center gap-3">
@@ -95,25 +96,17 @@ const Footer = () => {
                         <li><a href="#" className="hover:text-white transition">Online Booking</a></li>
                         <li><a href="#" className="hover:text-white transition">Calendar</a></li>
                         <li><a href="#" className="hover:text-white transition">Pay Later</a></li>
-                        <li><a href="#" className="hover:text-white transition">MySite</a></li>
+                        <li><Link href={"/"} className="hover:text-white transition">MySite</Link></li>
                         <li><a href="#" className="hover:text-white transition">Forms</a></li>
                         <li><a href="#" className="hover:text-white transition">Reports</a></li>
-                        <li><a href="#" className="hover:text-white transition">Vagaro Capital</a></li>
-                        <li><a href="#" className="hover:text-white transition">Branded App</a></li>
                     </ul>
                 </div>
 
                 <div>
                     <h4 className="text-white font-semibold text-sm mb-4">Business Products</h4>
                     <ul className="space-y-3 text-gray-400 text-sm">
-                        <li><a href="#" className="hover:text-white transition">PayPro</a></li>
-                        <li><a href="#" className="hover:text-white transition">PayPro Mini</a></li>
-                        <li><a href="#" className="hover:text-white transition">PayPro Duo</a></li>
-                        <li><a href="#" className="hover:text-white transition">Card Reader</a></li>
-                        <li><a href="#" className="hover:text-white transition">Pay Swivel Stand</a></li>
                         <li><a href="#" className="hover:text-white transition">QR Scanner</a></li>
                         <li><a href="#" className="hover:text-white transition">Receipt Printer</a></li>
-                        <li><a href="#" className="hover:text-white transition">Cash Drawer</a></li>
                     </ul>
                 </div>
 
@@ -123,11 +116,8 @@ const Footer = () => {
                         <li><a href="#" className="hover:text-white transition">About Us</a></li>
                         <li><a href="#" className="hover:text-white transition">Careers</a></li>
                         <li><a href="#" className="hover:text-white transition">Contact Us</a></li>
-                        <li><a href="#" className="hover:text-white transition">Vagaro Cares</a></li>
                         <li><a href="#" className="hover:text-white transition">Updates</a></li>
                         <li><a href="#" className="hover:text-white transition">Partnerships</a></li>
-                        <li><a href="#" className="hover:text-white transition">MySite Updates</a></li>
-                        <li><a href="#" className="hover:text-white transition">iconic.25</a></li>
                     </ul>
                 </div>
 
@@ -148,13 +138,12 @@ const Footer = () => {
 
             <div className="flex items-center justify-between mb-6">
                 <div className="relative">
-                    <select className="appearance-none bg-[#2a2a2a] text-gray-300 text-sm pl-10 pr-8 py-2.5 rounded-lg border border-gray-700 focus:outline-none cursor-pointer">
+                    <select className="appearance-none bg-[#2a2a2a] text-gray-300 text-sm pl-3 pr-8 py-2.5 rounded-lg border border-gray-700 focus:outline-none cursor-pointer">
                         <option>United States</option>
                         <option>United Kingdom</option>
                         <option>Canada</option>
                         <option>Australia</option>
                     </select>
-                    <span className="absolute left-3 top-1/2 -translate-y-1/2 text-base pointer-events-none">🇺🇸</span>
                     <svg className="absolute right-3 top-1/2 -translate-y-1/2 w-3 h-3 text-gray-400 pointer-events-none" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M19 9l-7 7-7-7"/>
                     </svg>
@@ -198,10 +187,10 @@ const Footer = () => {
 
             <div className="mb-6">
                 <p className="text-gray-400 text-sm mb-1">
-                    Contact Sales: <a href="tel:+19257180971" className="text-gray-300 underline hover:text-white">(925) 718-0971 ext. 1</a>
+                    Contact Sales: <a href="tel:+11234567890" className="text-gray-300 underline hover:text-white">(+1) 123-456-7890</a>
                 </p>
                 <p className="text-gray-400 text-sm mb-5">
-                    Contact Support: <a href="tel:+19254641932" className="text-gray-300 underline hover:text-white">(925) 464-1932 ext. 2</a>
+                    Contact Support: <a href="tel:+11234567890" className="text-gray-300 underline hover:text-white">(+1) 123-456-7890</a>
                 </p>
 
                 <div className="flex flex-wrap items-center gap-x-4 gap-y-2 text-sm text-gray-400 mb-5">
@@ -211,38 +200,13 @@ const Footer = () => {
                     <a href="#" className="underline hover:text-white transition">GDPR</a>
                     <a href="#" className="underline hover:text-white transition">Cookie Preferences</a>
                     <div className="flex items-center gap-2">
-                        <div className="w-9 h-5 bg-blue-500 rounded-full relative cursor-pointer flex-shrink-0">
-                            <div className="w-4 h-4 bg-white rounded-full absolute top-0.5 right-0.5 shadow"></div>
-                        </div>
                         <a href="#" className="underline hover:text-white transition">Your Privacy Choices</a>
                     </div>
                 </div>
 
-                <p className="text-gray-500 text-sm">© 2025 Vagaro, Inc.</p>
-                <p className="text-gray-500 text-sm">Vagaro Merchant Services is a registered ISO of PNC Bank, N.A., Pittsburgh, PA.</p>
+                <p className="text-gray-500 text-sm">© 2026 Chexaf, Inc.</p>
+                {/*<p className="text-gray-500 text-sm">Chexaf Merchant Services is a registered ISO of PNC Bank, N.A., Pittsburgh, PA.</p>*/}
             </div>
-
-            <div className="flex justify-center items-center gap-8 mt-8">
-                <div className="flex items-center gap-2 bg-[#2a2a2a] border border-gray-700 rounded-lg px-5 py-3">
-                    <div className="w-10 h-10 rounded-full bg-blue-600 flex items-center justify-center flex-shrink-0">
-                        <svg className="w-5 h-5 text-white" fill="currentColor" viewBox="0 0 24 24">
-                            <path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4z"/>
-                        </svg>
-                    </div>
-                    <div>
-                        <div className="text-gray-500 text-[9px] uppercase tracking-widest">HIPAA SEAL OF</div>
-                        <div className="text-white text-xs font-bold">HIPAA VERIFIED</div>
-                    </div>
-                </div>
-
-                <div className="flex items-center gap-2 bg-[#2a2a2a] border border-gray-700 rounded-lg px-5 py-3">
-                    <div className="w-8 h-8 bg-white rounded flex items-center justify-center flex-shrink-0">
-                        <span className="text-blue-700 font-black text-xs">PCI</span>
-                    </div>
-                    <div className="text-white font-bold text-lg tracking-wide">DSS</div>
-                </div>
-            </div>
-
         </footer>
     );
 }

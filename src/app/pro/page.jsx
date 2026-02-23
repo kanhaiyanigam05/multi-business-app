@@ -1,5 +1,6 @@
 import Link from "next/link";
 import Footer from "@/components/layout/Footer";
+import Header from "@/components/layout/Header";
 
 const ProPage = () => {
     return (
@@ -10,9 +11,10 @@ const ProPage = () => {
                 <Link href="/" className="bg-primary-500 hover:bg-primary-600 transition text-white font-semibold text-sm px-4 py-1.5 rounded-full ml-2">Try for Free →</Link>
             </div>
 
-            <header className="border-b border-gray-100 px-8 py-4 flex items-center justify-between sticky top-0 bg-white z-50">
+            <Header search={true} />
+            {/*<header className="border-b border-gray-100 px-8 py-4 flex items-center justify-between sticky top-0 bg-white z-50">
                 <div className="flex items-center gap-10">
-                    <Link href="/" className="text-primary-500 font-bold text-xl italic">vagaro</Link>
+                    <Link href="/" className="text-primary-500 font-bold text-xl italic">chexaf</Link>
                     <nav className="hidden lg:flex items-center gap-7 text-sm font-medium text-gray-700">
                         <Link href="#" className="text-primary-500 flex items-center gap-1">Book a Service <svg className="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg></Link>
                         <Link href="#" className="hover:text-gray-900">Business Types</Link>
@@ -32,13 +34,13 @@ const ProPage = () => {
                     <button className="text-sm font-medium text-gray-700 hover:text-gray-900">Log In</button>
                     <button className="bg-primary-500 hover:bg-primary-600 transition text-white text-sm font-semibold px-5 py-2.5 rounded-full cursor-pointer">Start Free Trial</button>
                 </div>
-            </header>
+            </header>*/}
 
             <section className="flex items-stretch min-h-[520px] overflow-hidden bg-white">
                 <div className="flex-1 flex flex-col justify-center px-16 py-16">
                     <p className="text-primary-500 font-bold text-xs uppercase tracking-widest mb-4">Appointment Scheduling Software for<br/>Beauty, Wellness, & Fitness</p>
                     <h1 className="text-5xl font-extrabold leading-tight text-gray-900 mb-5">Get Found, Get<br/>Booked, Get Paid</h1>
-                    <p className="text-gray-600 text-base max-w-md mb-8 leading-relaxed">Join thousands of salon, spa, and fitness businesses saving time with Vagaro&#39;s all-in-one platform. Book, manage, and relax while we handle the rest.</p>
+                    <p className="text-gray-600 text-base max-w-md mb-8 leading-relaxed">Join thousands of salon, spa, and fitness businesses saving time with Chexaf&#39;s all-in-one platform. Book, manage, and relax while we handle the rest.</p>
                     <div className="flex items-center gap-4 mb-8">
                         <button className="bg-primary-500 hover:bg-primary-600 transition text-white font-semibold px-7 py-3.5 rounded-full">Start Free Trial</button>
                         <a href="#" className="text-gray-700 font-medium hover:text-gray-900">Contact us →</a>
@@ -82,7 +84,7 @@ const ProPage = () => {
             </section>
 
             <section className="py-16 text-center overflow-hidden bg-white">
-                <p className="text-primary-500 font-bold text-xs uppercase tracking-widest mb-2">250K Business Professionals Booking on Vagaro</p>
+                <p className="text-primary-500 font-bold text-xs uppercase tracking-widest mb-2">250K Business Professionals Booking on Chexaf</p>
                 <h2 className="text-4xl font-bold text-gray-900 mb-2">What&#39;s Your Specialty?</h2>
                 <p className="text-gray-500 mb-10">Select your business type to see how we support businesses like yours.</p>
 
@@ -129,13 +131,13 @@ const ProPage = () => {
                     </div>
                     <div>
                         <h3 className="text-3xl font-bold text-gray-900 mb-4">Your calendar, reimagined.<br/>Introducing Aura.</h3>
-                        <p className="text-gray-500 leading-relaxed">Aura is Vagaro&#39;s refreshed UI, bringing a sleek new look, faster load times, and calendar improvements that make scheduling easier than ever.</p>
+                        <p className="text-gray-500 leading-relaxed">Aura is Chexaf&#39;s refreshed UI, bringing a sleek new look, faster load times, and calendar improvements that make scheduling easier than ever.</p>
                     </div>
                 </div>
 
                 <div className="text-center max-w-3xl mx-auto">
                     <h2 className="font-serif-display text-5xl font-bold text-gray-900 mb-4">Hardware You Can Trust</h2>
-                    <p className="text-gray-500 text-base">We offer all the hardware you need: cash drawers, stands, receipt printers, barcode scanners & credit card readers. Buy today and pay over time with Vagaro Capital.</p>
+                    <p className="text-gray-500 text-base">We offer all the hardware you need: cash drawers, stands, receipt printers, barcode scanners & credit card readers. Buy today and pay over time with Chexaf Capital.</p>
                 </div>
             </section>
 
@@ -156,17 +158,17 @@ const ProPage = () => {
                             <div className="h-44 flex items-center justify-center mb-4">
                                 <img src="https://images.unsplash.com/photo-1612198188060-c7c2a3b66eae?w=200&q=80" alt="Printer" className="h-36 object-contain" />
                             </div>
-                            <h4 className="font-bold text-gray-900 mb-1">Vagaro Printer</h4>
+                            <h4 className="font-bold text-gray-900 mb-1">Chexaf Printer</h4>
                             <p className="text-gray-500 text-sm mb-2">An essential part of your checkout</p>
                             <p className="font-bold text-gray-900 mb-2">$239</p>
-                            <a href="#" className="text-primary-500 text-sm font-medium hover:underline">Discover Vagaro Printer →</a>
+                            <a href="#" className="text-primary-500 text-sm font-medium hover:underline">Discover Chexaf Printer →</a>
                         </div>
                         <div className="bg-white rounded-2xl p-6 flex flex-col">
                             <div className="h-44 flex items-center justify-center mb-4">
                                 <img src="https://images.unsplash.com/photo-1601784551446-20c9e07cdbdb?w=200&q=80" alt="Cash Drawer" className="h-36 object-contain" />
                             </div>
                             <h4 className="font-bold text-gray-900 mb-1">Cash Drawer</h4>
-                            <p className="text-gray-500 text-sm mb-2">Vagaro Cash Drawer — a perfect blend of durability and functionality</p>
+                            <p className="text-gray-500 text-sm mb-2">Chexaf Cash Drawer — a perfect blend of durability and functionality</p>
                             <p className="font-bold text-gray-900 mb-2">$205</p>
                             <a href="#" className="text-primary-500 text-sm font-medium hover:underline">Discover Cash Drawer →</a>
                         </div>
@@ -219,13 +221,13 @@ const ProPage = () => {
                         <img src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?w=500&q=80" alt="Support agent" className="w-80 h-72 object-cover object-top rounded-2xl" />
 
                         <div className="absolute -top-6 -right-8 bg-white rounded-2xl shadow-xl p-5 w-60 text-sm text-gray-700 leading-relaxed">
-                            <p className="italic mb-3">" I&#39;m blown away with the customer service and support team. They are all friendly and helpful when you call in.. I&#39;m so glad that I changed to Vagaro."</p>
+                            <p className="italic mb-3">" I&#39;m blown away with the customer service and support team. They are all friendly and helpful when you call in.. I&#39;m so glad that I changed to Chexaf."</p>
                             <p className="text-primary-500 font-semibold text-sm">Steven B</p>
                         </div>
                     </div>
                     <div>
-                        <h3 className="text-2xl font-bold text-gray-900 mb-4">Switching to Vagaro is easy with white-glove support</h3>
-                        <p className="text-gray-500 leading-relaxed mb-5">The Vagaro team will handle the transfer of your client list, appointments, and more for FREE. Plus, Vagaro's dedicated Customer Support Team is available via live phone, chat & email to assist you 24/7.</p>
+                        <h3 className="text-2xl font-bold text-gray-900 mb-4">Switching to Chexaf is easy with white-glove support</h3>
+                        <p className="text-gray-500 leading-relaxed mb-5">The Chexaf team will handle the transfer of your client list, appointments, and more for FREE. Plus, Chexaf's dedicated Customer Support Team is available via live phone, chat & email to assist you 24/7.</p>
                         <a href="#" className="text-primary-500 font-semibold hover:underline">Start Free Trial ›</a>
                     </div>
                 </div>
@@ -244,7 +246,7 @@ const ProPage = () => {
                         <div className="bg-gray-100 rounded-3xl overflow-hidden w-72 h-[420px] relative shadow-xl">
                             <div className="absolute top-4 left-4 right-4 bg-white rounded-2xl shadow-md p-3 text-xs text-gray-700">
                                 <div className="flex items-center gap-2 mb-1">
-                                    <span className="text-primary-500 font-bold text-xs">VAGARO</span>
+                                    <span className="text-primary-500 font-bold text-xs">Chexaf</span>
                                     <span className="text-gray-400 ml-auto">now</span>
                                 </div>
                                 Good news! Your appointment is scheduled for Friday, August 26.
@@ -269,7 +271,7 @@ const ProPage = () => {
 
                     <div className="flex-1">
                         <h2 className="text-3xl font-bold text-gray-900 mb-3">Elevate Your Client's Booking Experience</h2>
-                        <p className="text-gray-500 mb-8">Vagaro's all-in-one solution enables effortless booking, automated reminders, client management & more</p>
+                        <p className="text-gray-500 mb-8">Chexaf's all-in-one solution enables effortless booking, automated reminders, client management & more</p>
                         <div className="grid grid-cols-3 gap-6">
                             <div className="flex items-start gap-3">
                                 <div className="w-10 h-10 rounded-full bg-primary-50 flex items-center justify-center flex-shrink-0">
@@ -286,7 +288,7 @@ const ProPage = () => {
                                 </div>
                                 <div>
                                     <p className="font-bold text-sm text-gray-900">Online Booking</p>
-                                    <p className="text-xs text-gray-500 mt-0.5">Send clients to your Vagaro Page to book on any device</p>
+                                    <p className="text-xs text-gray-500 mt-0.5">Send clients to your Chexaf Page to book on any device</p>
                                 </div>
                             </div>
                             <div className="flex items-start gap-3">
@@ -294,7 +296,7 @@ const ProPage = () => {
                                     <svg className="w-5 h-5 text-primary-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"/></svg>
                                 </div>
                                 <div>
-                                    <p className="font-bold text-sm text-gray-900">Vagaro AI</p>
+                                    <p className="font-bold text-sm text-gray-900">Chexaf AI</p>
                                     <p className="text-xs text-gray-500 mt-0.5">A transformative tool designed to elevate your client experience</p>
                                 </div>
                             </div>
@@ -303,7 +305,7 @@ const ProPage = () => {
                                     <svg className="w-5 h-5 text-primary-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"/></svg>
                                 </div>
                                 <div>
-                                    <p className="font-bold text-sm text-gray-900">Vagaro Connect</p>
+                                    <p className="font-bold text-sm text-gray-900">Chexaf Connect</p>
                                     <p className="text-xs text-gray-500 mt-0.5">A custom messaging platform designed for better connections</p>
                                 </div>
                             </div>
@@ -403,7 +405,7 @@ const ProPage = () => {
                     <svg className="w-7 h-7 text-primary-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/></svg>
                     mysite
                 </h2>
-                <p className="text-gray-500 max-w-xl mx-auto mb-4">Mysite's intuitive drag-and-drop builder lets you create a custom booking website that automatically connects with your Vagaro account while perfectly reflecting your brand.</p>
+                <p className="text-gray-500 max-w-xl mx-auto mb-4">Mysite's intuitive drag-and-drop builder lets you create a custom booking website that automatically connects with your Chexaf account while perfectly reflecting your brand.</p>
                 <a href="#" className="text-primary-500 font-semibold hover:underline">Try Now →</a>
 
                 <div className="mt-10 overflow-hidden">
@@ -447,13 +449,13 @@ const ProPage = () => {
                                 <svg className="w-8 h-8 text-purple-500" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l1.5 4.5L18 8l-4.5 1.5L12 14l-1.5-4.5L6 8l4.5-1.5L12 2zm6 10l.75 2.25L21 15l-2.25.75L18 18l-.75-2.25L15 15l2.25-.75L18 12zM5 14l.5 1.5L7 16l-1.5.5L5 18l-.5-1.5L3 16l1.5-.5L5 14z"/></svg>
                             </div>
                         </div>
-                        <p className="text-xs text-gray-400 text-right">Vagaro AI</p>
+                        <p className="text-xs text-gray-400 text-right">Chexaf AI</p>
                     </div>
 
                     <div>
-                        <p className="text-xs font-bold uppercase tracking-widest text-gray-500 mb-3">Vagaro AI</p>
-                        <h2 className="text-3xl font-bold text-gray-900 mb-4">Meet Your New Virtual Assistant: Vagaro AI</h2>
-                        <p className="text-gray-500 leading-relaxed">Do what you love and let Vagaro AI handle the rest! Whether it's booking appointments or recommending the perfect service, Vagaro AI has your back. Fully integrated with your Vagaro account, it works just the way you do—understanding your business and wowing your clients.</p>
+                        <p className="text-xs font-bold uppercase tracking-widest text-gray-500 mb-3">Chexaf AI</p>
+                        <h2 className="text-3xl font-bold text-gray-900 mb-4">Meet Your New Virtual Assistant: Chexaf AI</h2>
+                        <p className="text-gray-500 leading-relaxed">Do what you love and let Chexaf AI handle the rest! Whether it's booking appointments or recommending the perfect service, Chexaf AI has your back. Fully integrated with your Chexaf account, it works just the way you do—understanding your business and wowing your clients.</p>
                     </div>
                 </div>
 
@@ -461,7 +463,7 @@ const ProPage = () => {
                     <div className="w-64 flex-shrink-0">
                         <p className="text-primary-500 font-bold text-xs uppercase tracking-widest mb-3">Testimonials</p>
                         <h3 className="text-xl font-bold text-gray-900 mb-3">Supporting Businesses with Innovative Tools Built for Success</h3>
-                        <p className="text-gray-500 text-sm mb-4">Vagaro delivers 300+ customer-nominated enhancements every year</p>
+                        <p className="text-gray-500 text-sm mb-4">Chexaf delivers 300+ customer-nominated enhancements every year</p>
                         <a href="#" className="text-primary-500 text-xs font-bold uppercase tracking-wide flex items-center gap-2">
                             <span>▶</span> See what our service providers have to say
                         </a>
@@ -473,7 +475,7 @@ const ProPage = () => {
 
                     <div className="flex-1 grid grid-cols-2 gap-5">
                         <div className="border border-gray-200 rounded-2xl p-6">
-                            <p className="text-gray-700 text-sm leading-relaxed mb-4">"...recommend Vagaro to other...easy it is to use. <strong>Vagaro</strong> ...HIPAA compliant."</p>
+                            <p className="text-gray-700 text-sm leading-relaxed mb-4">"...recommend Chexaf to other...easy it is to use. <strong>Chexaf</strong> ...HIPAA compliant."</p>
                             <div className="flex items-center gap-3">
                                 <div className="w-10 h-10 rounded-full bg-gray-200 overflow-hidden"><img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=100&q=80" alt="" className="w-full h-full object-cover" /></div>
                                 <div>
@@ -484,7 +486,7 @@ const ProPage = () => {
                             </div>
                         </div>
                         <div className="border border-gray-200 rounded-2xl p-6">
-                            <p className="text-gray-700 text-sm leading-relaxed mb-4">"Vagaro provides an all-in-one solution that caters to all my business needs, including scheduling, point-of-sale, inventory, and payroll."</p>
+                            <p className="text-gray-700 text-sm leading-relaxed mb-4">"Chexaf provides an all-in-one solution that caters to all my business needs, including scheduling, point-of-sale, inventory, and payroll."</p>
                             <div className="flex items-center gap-3">
                                 <div className="w-10 h-10 rounded-full bg-gray-200 overflow-hidden"><img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?w=100&q=80" alt="" className="w-full h-full object-cover" /></div>
                                 <div>

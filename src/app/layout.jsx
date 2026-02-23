@@ -1,6 +1,7 @@
 import { Geist, Geist_Mono } from "next/font/google";
 import { primaryFont } from "@/config/fonts";
 import "./globals.css";
+import {LocationPermission} from "@/components/features/Locationpermission";
 
 export const metadata = {
   title: "Create Next App",
@@ -11,7 +12,10 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en">
       <body className={`${primaryFont.variable} font-primary antialiased`}>
+
         {children}
+        <LocationPermission />
+        <div id="modals-root" />
       </body>
     </html>
   );

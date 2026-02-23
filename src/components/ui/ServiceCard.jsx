@@ -2,10 +2,11 @@ import Image from "next/image";
 import {MapPin, Tag} from "lucide-react";
 import StarRating from "@/components/ui/StarRating";
 import {forwardRef} from "react";
+import Link from "next/link";
 
 const ServiceCard = forwardRef(({ item, ...props}, ref) => {
     return (
-        <div ref={ref} className={'card pb-3'} {...props}>
+        <Link href={'/deals/' + item.title} ref={ref} className={'card pb-3'} {...props}>
             <div className={'relative'}>
                 <Image src={item.image} alt={item.title} width={300} height={200} className={'object-cover w-full h-50'} />
                 <div className={'absolute bottom-0 right-0 px-2 py-0.5 bg-gray-800 flex items-center justify-center'}>
@@ -38,7 +39,7 @@ const ServiceCard = forwardRef(({ item, ...props}, ref) => {
                     <p className={'text-sm'}>{`${item.averageRating} (${item.totalReviews} Review${item.averageRating > 1 ? 's' : ''})`}</p>
                 </div>
             )}
-        </div>
+        </Link>
     );
 });
 export default ServiceCard;

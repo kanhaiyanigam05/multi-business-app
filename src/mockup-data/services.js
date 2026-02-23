@@ -389,4 +389,26 @@ const DEALS_HOME = [
     }
 ];
 
-export { SERVICES_HOME, DAILY_DEALS, LIVE_STREAM_CLASSES, DEALS_HOME };
+const DEAL = {
+    image: '/images/deals/01.jpg',
+    discount: 'UP TO 10% OFF',
+    title: 'Cherry payment plans',
+    business: 'Hairself extensions LLC',
+    distance: '1 mi',
+    rating: 5.0,
+    reviews: 1,
+    validFrom: 'Now',
+    highlights: `Dear Valued Client Get our most popular treatments now and pay later with Cherry payment plans. Cherry is a leading patient "buy now, pay later" option that makes it easy to spread your payments over time. Quickly get pre-approved for up to $10,000 today using this link!`,
+    finePrint: 'https://pay.withcherry.com/hairselfextensions?utm_source=merchant&utm_medium=email',
+    about: `Mandy is a licensed cosmetologist with a degree in cosmetology and over ten years of experience in the industry. She honed her skills in blowouts, braids, and updos at Dry Bar and served as an extension educator at Monti Extensions Academy in San Francisco for three years. Certified by prestigious companies such as Perfect Locks, Milvali, Bellami, Waterfall beaded row and combline. she specializes in micro-link wefts, I-tips, K-tips, and tape-ins. As a certified Masters of Balayage stylist, Mandy excels in creative color, dimensional highlights, and color correction. Committed to hair transformations, she stays abreast of industry trends and draws inspiration from her clients and peers. Mandy is dedicated to providing exceptional hair experiences that align with each client's unique vision.`,
+    address: '1779 Union Street, San Francisco, CA 94123',
+    lat: 37.7991,
+    lng: -122.4292,
+    services: [
+        { title: 'Lash Lift Brow Laminati...', distance: '1mi', image: '/images/deals/02.jpg', discount: '10' },
+        { title: 'Discount on Permanent M...', distance: '1mi', image: '/images/deals/03.jpg', discount: '0', price: '100', compare_at_price: '150' },
+        { title: 'Best Eyelash Extensions...', distance: '1mi', image: '/images/deals/04.jpg', discount: '0', price: '0' },
+    ],
+};
+
+export { SERVICES_HOME, DAILY_DEALS, LIVE_STREAM_CLASSES, DEALS_HOME, DEAL };
